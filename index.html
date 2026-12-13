@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="東洋医学・鍼灸関連の学習Webアプリをまとめた統合ポータルサイトです。">
+  <title>東洋医学 学習アプリポータル</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="site-brand">
+        <span class="brand-mark" aria-hidden="true">☯</span>
+        <div class="brand-text">
+          <h1 class="site-title">東洋医学 学習アプリポータル</h1>
+          <p class="site-subtitle">基礎理論から経穴・弁証論治まで、目的に合わせてすぐ学べる総合ハブ</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="container">
+      <section class="apps-section" aria-labelledby="apps-heading">
+        <div class="section-header">
+          <h2 id="apps-heading" class="section-title">学習アプリ一覧</h2>
+          <p class="section-count" id="app-count" aria-live="polite"></p>
+        </div>
+        <div class="apps-grid" id="apps-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="copyright">&copy; 2026 東洋医学 学習アプリポータル</p>
+    </div>
+  </footer>
+
+  <script src="apps.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
