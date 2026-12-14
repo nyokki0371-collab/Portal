@@ -30,7 +30,7 @@ const APPS = [
     name: "経穴トレーニング",
     description:
       "14経脈に属する各経穴の名称や所在、五要穴・五兪穴などの知識を問題形式で学習できるトレーニングアプリです。",
-    url: "https://nyokki0371-collab.github.io/-/",
+    url: "https://nyokki0371-collab.github.io/keiketsu-trainer/",
     icon: "📍",
     tag: "経絡・経穴"
   },
