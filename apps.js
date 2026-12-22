@@ -43,7 +43,7 @@ const APPS = [
     tag: "臨床実践"
   },
   {
-    name: "ヴジュアル式経穴トレーニング",
+    name: "ビジュアル式経穴トレーニング",
     description:
       "イラストや身体の図を見ながら、経穴の位置を視覚的に学習できるトレーニングアプリです。",
     url: "https://nyokki0371-collab.github.io/keiketsu-visual/",
