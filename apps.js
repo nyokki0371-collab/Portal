@@ -41,5 +41,21 @@ const APPS = [
     url: "https://nyokki0371-collab.github.io/bensyo/",
     icon: "🩺",
     tag: "臨床実践"
+  },
+  {
+    name: "ヴジュアル式経穴トレーニング",
+    description:
+      "イラストや身体の図を見ながら、経穴の位置を視覚的に学習できるトレーニングアプリです。",
+    url: "https://nyokki0371-collab.github.io/keiketsu-visual/",
+    icon: "🖼️",
+    tag: "経絡・経穴"
+  },
+  {
+    name: "経穴カルタ",
+    description:
+      "五兪穴・五要穴について、カルタ形式で楽しく学習できるサイトです。対戦機能も搭載しています。",
+    url: "https://nyokki0371-collab.github.io/keiketu-karuta/",
+    icon: "🎴",
+    tag: "経絡・経穴"
   }
 ];
